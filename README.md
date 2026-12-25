@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/one-layer-attention-safety. This repository is kept as a read-only archive.
+
 # Safety of one softmax attention layer: decidable with one head, undecidable with two
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
